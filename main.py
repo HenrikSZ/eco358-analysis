@@ -1,7 +1,7 @@
 import pathlib
 import pandas as pd
 
-TICKERS = ["jnj.us", "nvda.us", "xom.us", "khc.us", "dal.us", "^spx"]
+TICKERS = ["jnj.us", "intc.us", "xom.us", "wmt.us", "dal.us", "^spx"]
 
 FIRST_DATE = '2016-03-21'
 LAST_DATE = '2026-03-20'
